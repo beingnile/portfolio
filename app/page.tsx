@@ -81,7 +81,7 @@ export default function Portfolio() {
             holes in them.
           </p>
           <p>
-            I freelance for StrataxIQ, building backends for CRM, ERP,
+            I freelanced for StrataxIQ upto December 2026, building backends for CRM, ERP,
             device management and guest WiFi products. Until October
             2026 I built event ticketing on M-Pesa for Zuka, and I still help
             out there with occasional maintenance.
@@ -116,7 +116,7 @@ export default function Portfolio() {
                   StrataxIQ
                 </a>
               </h3>
-              <span className="text-xs">03/2026 – Present</span>
+              <span className="text-xs">03/2026 – 12/2026</span>
             </div>
             <p className="text-sm mb-3">Remote</p>
             <ul className="text-sm space-y-1 ml-4">
