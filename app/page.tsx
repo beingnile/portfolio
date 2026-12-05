@@ -398,7 +398,7 @@ export default function Portfolio() {
             >
               {'>'}{' '}
               <a
-                href="https://fikisha.me/"
+                href="https://hooma.co.ke/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="underline"
